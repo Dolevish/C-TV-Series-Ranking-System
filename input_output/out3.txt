@@ -1,0 +1,206 @@
+********** Main Menu **************
+1. Unify Database
+2. Get Unify Database Details
+3. Print The Series List Sorted By Code
+4. Add Watching Details
+5. Show All Watching Details
+6. Print Series Sorted By Rank
+7. Make Series File Sorted By Rank
+8. Exit
+Enter Your Selection:
+Wrong input, try again: Enter First File Name:
+Enter Second File Name:
+Unify Succeeded
+********** Main Menu **************
+1. Unify Database
+2. Get Unify Database Details
+3. Print The Series List Sorted By Code
+4. Add Watching Details
+5. Show All Watching Details
+6. Print Series Sorted By Rank
+7. Make Series File Sorted By Rank
+8. Exit
+Enter Your Selection:
+Get Unify Database Details Succeeded
+********** Main Menu **************
+1. Unify Database
+2. Get Unify Database Details
+3. Print The Series List Sorted By Code
+4. Add Watching Details
+5. Show All Watching Details
+6. Print Series Sorted By Rank
+7. Make Series File Sorted By Rank
+8. Exit
+Enter Your Selection:
+Insert Serie Code:Insert Season Number (1 - 6):Wrong season number, try again:Wrong season number, try again:series: 112, season: 5 accepted!
+********** Main Menu **************
+1. Unify Database
+2. Get Unify Database Details
+3. Print The Series List Sorted By Code
+4. Add Watching Details
+5. Show All Watching Details
+6. Print Series Sorted By Rank
+7. Make Series File Sorted By Rank
+8. Exit
+Enter Your Selection:
+Insert Serie Code:Insert Season Number (1 - 10):series: 313, season: 3 accepted!
+********** Main Menu **************
+1. Unify Database
+2. Get Unify Database Details
+3. Print The Series List Sorted By Code
+4. Add Watching Details
+5. Show All Watching Details
+6. Print Series Sorted By Rank
+7. Make Series File Sorted By Rank
+8. Exit
+Enter Your Selection:
+Insert Serie Code:Insert Season Number (1 - 6):series: 22, season: 6 accepted!
+********** Main Menu **************
+1. Unify Database
+2. Get Unify Database Details
+3. Print The Series List Sorted By Code
+4. Add Watching Details
+5. Show All Watching Details
+6. Print Series Sorted By Rank
+7. Make Series File Sorted By Rank
+8. Exit
+Enter Your Selection:
+Watching Details
+Series Code:112, Season Number:5
+Series Code:313, Season Number:3
+Series Code:022, Season Number:6
+********** Main Menu **************
+1. Unify Database
+2. Get Unify Database Details
+3. Print The Series List Sorted By Code
+4. Add Watching Details
+5. Show All Watching Details
+6. Print Series Sorted By Rank
+7. Make Series File Sorted By Rank
+8. Exit
+Enter Your Selection:
+RANK 1
+022-House of Cards
+  Season 1: 0
+  Season 2: 0
+  Season 3: 0
+  Season 4: 0
+  Season 5: 0
+  Season 6: 1
+112-The Americans
+  Season 1: 0
+  Season 2: 0
+  Season 3: 0
+  Season 4: 0
+  Season 5: 1
+  Season 6: 0
+313-You
+  Season 1: 0
+  Season 2: 0
+  Season 3: 1
+  Season 4: 0
+  Season 5: 0
+  Season 6: 0
+  Season 7: 0
+  Season 8: 0
+  Season 9: 0
+  Season 10: 0
+RANK 0
+002-Breaking Bad
+  Season 1: 0
+  Season 2: 0
+  Season 3: 0
+004-Squid Game
+  Season 1: 0
+  Season 2: 0
+  Season 3: 0
+007-The Crown
+  Season 1: 0
+  Season 2: 0
+008-Money Heist
+  Season 1: 0
+  Season 2: 0
+  Season 3: 0
+  Season 4: 0
+009-The White Lotus
+  Season 1: 0
+  Season 2: 0
+010-Black Mirror
+  Season 1: 0
+  Season 2: 0
+035-Euphoria
+  Season 1: 0
+  Season 2: 0
+  Season 3: 0
+  Season 4: 0
+  Season 5: 0
+036-The Boys
+  Season 1: 0
+  Season 2: 0
+  Season 3: 0
+  Season 4: 0
+  Season 5: 0
+037-Emily in Paris
+  Season 1: 0
+  Season 2: 0
+  Season 3: 0
+  Season 4: 0
+040-Chernobyl
+  Season 1: 0
+  Season 2: 0
+099-Killing Eve
+  Season 1: 0
+111-This Is Us
+  Season 1: 0
+  Season 2: 0
+  Season 3: 0
+123-Felicity
+  Season 1: 0
+  Season 2: 0
+  Season 3: 0
+  Season 4: 0
+242-Altered Carbon
+  Season 1: 0
+  Season 2: 0
+276-Ozark
+  Season 1: 0
+  Season 2: 0
+  Season 3: 0
+  Season 4: 0
+  Season 5: 0
+  Season 6: 0
+355-Big Little Lies
+  Season 1: 0
+  Season 2: 0
+  Season 3: 0
+  Season 4: 0
+  Season 5: 0
+  Season 6: 0
+  Season 7: 0
+401-Riverdale
+  Season 1: 0
+  Season 2: 0
+  Season 3: 0
+  Season 4: 0
+402-The X-Files
+  Season 1: 0
+  Season 2: 0
+  Season 3: 0
+444-Dark
+  Season 1: 0
+  Season 2: 0
+445-Broadchurch
+  Season 1: 0
+  Season 2: 0
+  Season 3: 0
+********** Main Menu **************
+1. Unify Database
+2. Get Unify Database Details
+3. Print The Series List Sorted By Code
+4. Add Watching Details
+5. Show All Watching Details
+6. Print Series Sorted By Rank
+7. Make Series File Sorted By Rank
+8. Exit
+Enter Your Selection:
+End of The Program.
